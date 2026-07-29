@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ayman ❤️ Chaimae</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div id="intro">
+
+    <h1 class="intro-title">
+        Ayman ❤️ Chaimae
+    </h1>
+
+    <p class="intro-text">
+    <span id="typing"></span>
+</p>
+
+</div>
+
+<nav id="navbar">
+
+    <div class="logo">
+        ✨ A ❤️ C
+    </div>
+
+    <ul>
+
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#compteur">Ensemble</a></li>
+        <li><a href="#bucket">Bucket List</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+
+    </ul>
+
+</nav>
+
+<div id="stars"></div>
+
+<div class="moon"></div>
+
+<div class="shooting-stars">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<section class="hero" id="hero">
+
+<h3>✨ Bienvenue dans notre univers ✨</h3>
+
+<h1>Ayman ❤️ Chaimae</h1>
+
+<p>
+
+Dans un univers rempli de milliards d'étoiles...
+
+je n'en ai choisi qu'une.
+
+❤️
+
+</p>
+
+<div class="photos">
+
+<div class="photo-card">
+
+<img src="images/ayman.jpeg" class="photo">
+
+<h2>Ayman</h2>
+
+</div>
+
+<div class="heart">
+❤️
+</div>
+
+<div class="photo-card">
+
+<img src="images/chaimae2.jpeg" class="photo">
+
+<h2>Chaimae</h2>
+
+</div>
+
+</div>
+
+<a href="#compteur" class="btn">
+
+Entrer dans notre univers
+
+</a>
+
+</section>
+
+<section id="compteur">
+    
+
+<h2>
+
+Nous nous parlons depuis
+
+</h2>
+
+<div class="timer">
+
+<div class="time">
+
+<span id="days">0</span>
+
+<p>Jours</p>
+
+</div>
+
+<div class="time">
+
+<span id="hours">0</span>
+
+<p>Heures</p>
+
+</div>
+
+<div class="time">
+
+<span id="minutes">0</span>
+
+<p>Minutes</p>
+
+</div>
+
+<div class="time">
+
+<span id="seconds">0</span>
+
+<p>Secondes</p>
+
+</div>
+
+</div>
+
+</section> 
+<section id="bucket">
+
+    <h2>⭐ Notre Bucket List ⭐</h2>
+
+    <div class="bucket-container">
+
+        <label class="task">
+            <input type="checkbox">
+            Regarder les étoiles ensemble 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Faire un Saut en Parachute 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Faire Le tour de Casa en Avion 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Faire un pique-nique sur la plage 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Dormir à la belle étoile 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Faire une journée "OUI" ou chacun accepete les activités proposées par l'autre. 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Faire du parapente ou monter dans une montgolfière 🌌
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Faire du Karting 🌌
+        </label>
+
+
+        <label class="task">
+            <input type="checkbox">
+            Faire un voyage à deux ✈️
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Voir un coucher de soleil ❤️
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Passer une nuit entière à discuter 🌙
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Créer notre maison 🏡
+        </label>
+
+        <label class="task">
+            <input type="checkbox">
+            Se marier 💍
+        </label>
+
+    </div>
+
+</section>
+
+<section id="coffre">
+
+    <h2>🔒 Coffre Secret</h2>
+
+    <p>
+        Seuls nos cœurs connaissent le mot de passe...
+    </p>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Mot de passe..."
+    >
+
+    <button onclick="ouvrirCoffre()">
+        Ouvrir
+    </button>
+
+    <div id="secret">
+
+        <h3>❤️ Surprise ❤️</h3>
+
+        <p>
+
+            Merci d'être entrée dans ma vie.
+
+            Tu rends chacun de mes jours plus beaux.
+
+            Je t'adore à l'infini. ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<section id="easter">
+
+    <h2>🤍 Une dernière question...</h2>
+
+    <p>Quelle est la plus belle fille au monde ?</p>
+
+    <input
+        type="text"
+        id="answer"
+        placeholder="Écris ta réponse ici..."
+    >
+
+    <br><br>
+
+    <button onclick="checkAnswer()">
+        Valider ❤️
+    </button>
+
+    <div id="magicAnswer"></div>
+
+</section>
+
+<section id="gallery">
+
+    <h2>📸 Nos souvenirs</h2>
+
+    <div class="gallery-grid">
+
+        <img src="images/ayman.jpeg" class="gallery-img">
+        <img src="images/chaimae.jpeg" class="gallery-img">
+        <img src="images/ibiza.jpeg" class="gallery-img">
+        <img src="images/chaimae2.jpeg" class="gallery-img">
+
+    </div>
+
+</section>
+
+<section id="messages">
+
+    <h2>💌 Messages Secrets</h2>
+
+    <div class="cards">
+
+        <div class="card" onclick="flipCard(this)">
+            <div class="front">❤️ Clique ici</div>
+            <div class="back">
+                Tu rends ma vie plus belle chaque jour.
+            </div>
+        </div>
+
+        <div class="card" onclick="flipCard(this)">
+            <div class="front">🌙 Clique ici</div>
+            <div class="back">
+                Merci d'être entrée dans ma vie.
+            </div>
+        </div>
+
+        <div class="card" onclick="flipCard(this)">
+            <div class="front">⭐ Clique ici</div>
+            <div class="back">
+                J'espère vivre encore des milliers de souvenirs avec toi.
+            </div>
+        </div>
+
+    </div>
+
+
+</section>
+
+<section id="love-letter">
+
+    <h2>💌 Une dernière chose...</h2>
+
+    <p class="letter-sub">
+        J'ai encore quelque chose à te dire...
+    </p>
+
+    <div id="envelope" onclick="openLetter()">
+
+        <div class="flap"></div>
+
+        <div class="body"></div>
+
+        <div id="letter">
+
+            <h3>Pour Chaimae ❤️</h3>
+
+            <p>
+Si tu lis cette lettre, c'est que tu es arrivée jusqu'au bout de ce petit univers.
+
+Merci d'être entrée dans ma vie.
+
+Depuis que nous nous parlons, chaque journée a une saveur différente.
+
+Tu me fais sourire, tu me fais rire, et tu rends tout plus beau.
+
+J'espère qu'un jour nous relirons cette lettre ensemble.
+
+❤️
+
+— Ayman
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div id="lightbox">
+
+    <span id="close">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+
+
+<canvas id="particles"></canvas>
+<script src="script.js"></script>
+
+</body>
+
+</html>
